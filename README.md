@@ -104,3 +104,8 @@ In addition, a project MCP server (`.bob/mcp.json`) was loaded and called as `mc
 - `bob-for-i-package` and `bob-devsecops-package` record that both packages are, per the docs, described for the IDE only. For Shell workers on IBM i the fallback is `bob-ibmi-tools` (and `bob-ibmi-ozgar-mcp` with Ozgar MCP).
 - Evidence markers such as `(verified 2.0.6)` mean the statement was observed on a local Bob 2.0.6 install, not taken from the docs. The two approval dialogs that remain under `--auto-approve --trust` are marked `(observed live on 2.1.0 in a Firstmate adapter run; ...)` or short `(observed 2.1.0)`. They were seen live in the Bob adapter work for Firstmate; their message texts and the command security default were cross-checked in the `@ibm/bob` 2.1.0 package, while the triggers of the protected-files dialog come from that run only. Nothing was run again for this set.
 - Re-read after every Bob upgrade: `bob-troubleshooting-pitfalls/references/versions.md` lists what to re-check.
+
+## License
+
+Copyright 2026 thelad-dev. My own texts in this repository are licensed under the Apache License 2.0, see [LICENSE](LICENSE).
+The license does not cover IBM documentation, product names or trademarks; facts and short option names taken from the pages in [SOURCES.md](SOURCES.md) remain subject to the terms of their owners.
